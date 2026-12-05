@@ -1,0 +1,6 @@
+{
+  "name": "The Study Desk",
+  "description": "An interactive psychology, cognitive science, and school study hub inspired by The Study Desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
